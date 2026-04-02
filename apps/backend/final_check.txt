@@ -1,0 +1,6 @@
+src/modules/administrative/interfaces/http/administrative.controller.ts(26,58): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'AvalStatus | undefined'.
+  Type 'string' is not assignable to type 'AvalStatus | undefined'.
+src/modules/administrative/interfaces/http/administrative.controller.ts(33,60): error TS2345: Argument of type 'string' is not assignable to parameter of type 'AvalStatus'.
+src/modules/administrative/interfaces/http/administrative.controller.ts(47,61): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'ReimbursementStatus | undefined'.
+  Type 'string' is not assignable to type 'ReimbursementStatus | undefined'.
+src/modules/auth/infrastructure/strategies/jwt.strategy.ts(5,31): error TS2307: Cannot find module '../../prisma/prisma.service' or its corresponding type declarations.

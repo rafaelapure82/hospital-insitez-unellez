@@ -1,0 +1,54 @@
+﻿
+> @hospital-insitez/backend@0.1.0 start C:\insitez\hospital-insitez\apps\backend
+> node dist/apps/backend/src/main.js
+
+node.exe : node:intern
+al/modules/esm/loader:
+352
+En C:\Program 
+Files\nodejs\npx.ps1: 
+29 Carácter: 3
++   & $NODE_EXE 
+$NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (node:inter   
+ nal/modules/esm/l    
+oader:352:String)     
+[], RemoteExcept    
+ion
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+      throw new 
+ERR_REQUIRE_ESM(url, 
+true);
+      ^
+
+Error 
+[ERR_REQUIRE_ESM]: 
+require() of ES 
+Module file:///C:/insi
+tez/hospital-insitez/n
+ode_modules/.pnpm/@pri
+sma+client@6.19.2_pris
+ma@6.19.2_typescript@5
+.9.3__typescript@5.9.3
+/node_modules/@prisma/
+client/default.js not 
+supported.
+    at TracingChannel.
+traceSync (node:diagno
+stics_channel:315:14) 
+{
+  code: 
+'ERR_REQUIRE_ESM'
+}
+
+Node.js v22.11.0
+C:\insitez\hospital-insitez\apps\backend:
+ÔÇëERR_PNPM_RECURSIVE_RUN_FIRST_FAILÔÇë @hospital-insitez/backend@0.1.0 start: `node dist/apps/backend/src/main.js`
+Exit status 1

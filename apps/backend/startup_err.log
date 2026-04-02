@@ -1,0 +1,83 @@
+﻿[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPrismaModule dependencies initialized[39m[38;5;3m +28ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +7ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEncryptionModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppointmentsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPharmacyModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mLaboratoryModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuditModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mEmergencyModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mObservationModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mHospitalizationModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAdministrativeModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPatientsModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:23 p.┬ám. [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuthController {/api/v1/auth}:[39m[38;5;3m +65ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/login, POST} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/register, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/refresh, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/auth/logout, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPatientController {/api/v1/patients}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/patients/:id, DELETE} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAppointmentController {/api/v1/appointments}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/:id/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/doctor/:doctorId/schedule, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/appointments/doctor/:doctorId/slots, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mEmergencyController {/api/v1/emergency}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/emergency, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/emergency/active, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/emergency/occupancy, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/emergency/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/emergency/:id/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/emergency/:id/assign-bed/:bedId, PUT} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mObservationController {/api/v1/observation}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/observation/:emergencyId/admit, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/observation/active, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/observation/occupancy, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/observation/:id/evolution, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/observation/:id/discharge, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mHospitalizationController {/api/v1/hospitalization}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/hospitalization/referrals, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/hospitalization/referrals, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/hospitalization/referrals/:id, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/hospitalization/referrals/:id/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPharmacyController {/api/v1/pharmacy}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/pharmacy/medications, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/pharmacy/medications, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/pharmacy/alerts/low-stock, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/pharmacy/inventory/by-area, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/pharmacy/dispensations, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/pharmacy/dispensations/patient/:patientId, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mLaboratoryController {/api/v1/laboratory}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/laboratory/orders, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/laboratory/orders/pending, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/laboratory/orders/patient/:patientId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/laboratory/orders/:id/sample-collected, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/laboratory/orders/:id/results, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAdministrativeController {/api/v1/administrative}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/aval-letters, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/aval-letters, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/aval-letters/:id/status, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/reimbursements, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/reimbursements, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/reimbursements/:id/review, PUT} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/censuses, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/censuses, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/administrative/dashboard, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mAuditController {/api/v1/audit}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/audit/logs, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/audit/medical-record/:recordId/access, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/v1/audit/consents/patient/:patientId, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 15460  - [39m19/03/2026, 4:51:24 p.┬ám. [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +60ms[39m

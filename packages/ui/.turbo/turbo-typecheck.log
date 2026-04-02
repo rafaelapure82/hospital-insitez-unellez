@@ -1,0 +1,4 @@
+
+> @hospital-insitez/ui@0.1.0 typecheck C:\insitez\hospital-insitez\packages\ui
+> vue-tsc --noEmit
+

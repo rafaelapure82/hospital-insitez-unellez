@@ -1,0 +1,85 @@
+﻿node : node:internal/m
+odules/esm/resolve:105
+3
+En línea: 1 Carácter: 
+1
++ node apps/backend/di
+st/apps/backend/src/ma
+in.js > 
+apps\backend\real_e 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (node:inter   
+ nal/modules/esm/r    
+esolve:1053:Strin    
+g) [], RemoteExce    
+ption
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+    throw error;
+    ^
+
+Error [ERR_UNSUPPORTED
+_DIR_IMPORT]: 
+Directory import 'C:\i
+nsitez\hospital-insite
+z\packages\database\sr
+c\generated' is not 
+supported resolving 
+ES modules imported 
+from C:\insitez\hospit
+al-insitez\packages\da
+tabase\src\index.ts
+    at 
+finalizeResolution (no
+de:internal/modules/es
+m/resolve:251:11)
+    at moduleResolve (
+node:internal/modules/
+esm/resolve:913:10)
+    at defaultResolve 
+(node:internal/modules
+/esm/resolve:1037:11)
+    at ModuleLoader.de
+faultResolve (node:int
+ernal/modules/esm/load
+er:650:12)
+    at 
+#cachedDefaultResolve 
+(node:internal/modules
+/esm/loader:599:25)
+    at ModuleLoader.ge
+tModuleJobForRequire (
+node:internal/modules/
+esm/loader:349:53)
+    at new 
+ModuleJobSync (node:in
+ternal/modules/esm/mod
+ule_job:338:34)
+    at ModuleLoader.im
+portSyncForRequire (no
+de:internal/modules/es
+m/loader:322:11)
+    at loadESMFromCJS 
+(node:internal/modules
+/cjs/loader:1381:24)
+    at 
+Module._compile (node:
+internal/modules/cjs/l
+oader:1503:5) {
+  code: 'ERR_UNSUPPORT
+ED_DIR_IMPORT',
+  url: 'file:///C:/ins
+itez/hospital-insitez/
+packages/database/src/
+generated'
+}
+
+Node.js v22.11.0

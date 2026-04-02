@@ -1,0 +1,32 @@
+{
+  "name": "hospital-insitez",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sistema de Gestión Hospitalaria INSITEZ - UNELLEZ VPDR",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "format": "turbo run format",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean && rimraf node_modules",
+    "db:generate": "pnpm --filter @hospital-insitez/database generate",
+    "db:push": "pnpm --filter @hospital-insitez/database push",
+    "db:migrate": "pnpm --filter @hospital-insitez/database migrate",
+    "db:studio": "pnpm --filter @hospital-insitez/database studio",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "husky": "^9.1.7",
+    "rimraf": "^6.0.1",
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

@@ -1,0 +1,4 @@
+
+> @hospital-insitez/frontend@0.1.0 typecheck C:\insitez\hospital-insitez\apps\frontend
+> vue-tsc --noEmit
+

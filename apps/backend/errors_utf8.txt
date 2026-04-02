@@ -1,0 +1,22 @@
+﻿src/modules/administrative/application/services/administrative.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/administrative/application/services/administrative.service.ts(3,35): error TS2307: Cannot find module '../../../common/encryption/encryption.service' or its corresponding type declarations.
+src/modules/appointments/application/services/appointment.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/audit/application/services/audit.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/auth/application/services/auth.service.ts(5,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/auth/infrastructure/strategies/jwt.strategy.ts(5,31): error TS2307: Cannot find module '../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/emergency/application/services/emergency.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/emergency/application/services/emergency.service.ts(3,35): error TS2307: Cannot find module '../../../common/encryption/encryption.service' or its corresponding type declarations.
+src/modules/emergency/application/services/emergency.service.ts(60,36): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/modules/emergency/application/services/emergency.service.ts(61,38): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/modules/emergency/application/services/emergency.service.ts(65,37): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/modules/emergency/application/services/emergency.service.ts(66,38): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/modules/emergency/application/services/emergency.service.ts(70,39): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/modules/emergency/application/services/emergency.service.ts(71,40): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/modules/hospitalization/application/services/hospitalization.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/hospitalization/application/services/hospitalization.service.ts(3,35): error TS2307: Cannot find module '../../../common/encryption/encryption.service' or its corresponding type declarations.
+src/modules/laboratory/application/services/laboratory.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/observation/application/services/observation.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/observation/application/services/observation.service.ts(3,35): error TS2307: Cannot find module '../../../common/encryption/encryption.service' or its corresponding type declarations.
+src/modules/patients/application/services/patient.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.
+src/modules/patients/application/services/patient.service.ts(3,35): error TS2307: Cannot find module '../../../common/encryption/encryption.service' or its corresponding type declarations.
+src/modules/pharmacy/application/services/pharmacy.service.ts(2,31): error TS2307: Cannot find module '../../../prisma/prisma.service' or its corresponding type declarations.

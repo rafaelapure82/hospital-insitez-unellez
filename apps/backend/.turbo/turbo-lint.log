@@ -1,0 +1,337 @@
+
+> @hospital-insitez/backend@0.1.0 lint C:\insitez\hospital-insitez\apps\backend
+> biome check .
+
+.\vitest.config.ts organizeImports ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Skipped 41 suggested fixes.
+If you wish to apply the suggested (unsafe) fixes, use the command biome check --fix --unsafe
+
+The number of diagnostics exceeds the number allowed by Biome.
+Diagnostics not shown: 246.
+Checked 58 files in 106ms. No fixes applied.
+Found 219 errors.
+Found 47 warnings.
+  × Import statements could be sorted:
+  
+     1    │ - import·{·defineConfig·}·from·'vitest/config';
+     2    │ - import·{·resolve·}·from·'node:path';
+        1 │ + import·{·resolve·}·from·'node:path';
+        2 │ + import·{·defineConfig·}·from·'vitest/config';
+     3  3 │   
+     4  4 │   export default defineConfig({
+  
+
+.\src\prisma\prisma.service.ts:1:8 lint/style/useImportType  FIXABLE  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ! Some named imports are only used as types.
+  
+  > 1 │ import { Injectable, OnModuleInit, OnModuleDestroy } from '@nestjs/common';
+      │        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    2 │ import { PrismaClient } from '@hospital-insitez/database';
+    3 │ 
+  
+  i This import is only used as a type.
+  
+  > 1 │ import { Injectable, OnModuleInit, OnModuleDestroy } from '@nestjs/common';
+      │                      ^^^^^^^^^^^^
+    2 │ import { PrismaClient } from '@hospital-insitez/database';
+    3 │ 
+  
+  i This import is only used as a type.
+  
+  > 1 │ import { Injectable, OnModuleInit, OnModuleDestroy } from '@nestjs/common';
+      │                                    ^^^^^^^^^^^^^^^
+    2 │ import { PrismaClient } from '@hospital-insitez/database';
+    3 │ 
+  
+  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessary modules.
+  
+  i Safe fix: Add inline type keywords.
+  
+    1 │ import·{·Injectable,·type·OnModuleInit,·type·OnModuleDestroy·}·from·'@nestjs/common';
+      │                      +++++              +++++                                        
+
+.\src\prisma\prisma.service.ts organizeImports ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Import statements could be sorted:
+  
+     1    │ - import·{·Injectable,·OnModuleInit,·OnModuleDestroy·}·from·'@nestjs/common';
+     2    │ - import·{·PrismaClient·}·from·'@hospital-insitez/database';
+        1 │ + import·{·PrismaClient·}·from·'@hospital-insitez/database';
+        2 │ + import·{·Injectable,·OnModuleDestroy,·OnModuleInit·}·from·'@nestjs/common';
+     3  3 │   
+     4  4 │   @Injectable()
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:18:26 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    16 │   @Roles(Role.ADMIN, Role.FARMACIA)
+    17 │   @ApiOperation({ summary: 'Registrar medicamento' })
+  > 18 │   async createMedication(@Body() data: Record<string, unknown>) {
+       │                          ^^^^^^^
+    19 │     return this.pharmacyService.createMedication(data as never);
+    20 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:24:17 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    22 │   @Get('medications')
+    23 │   @ApiOperation({ summary: 'Listar medicamentos' })
+  > 24 │   async findAll(@Query('area') area?: string, @Query('lowStock') lowStock?: boolean) {
+       │                 ^^^^^^^^^^^^^^
+    25 │     return this.pharmacyService.findAll({ area, lowStock });
+    26 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:24:47 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    22 │   @Get('medications')
+    23 │   @ApiOperation({ summary: 'Listar medicamentos' })
+  > 24 │   async findAll(@Query('area') area?: string, @Query('lowStock') lowStock?: boolean) {
+       │                                               ^^^^^^^^^^^^^^^^^^
+    25 │     return this.pharmacyService.findAll({ area, lowStock });
+    26 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:44:28 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    42 │   @Roles(Role.ADMIN, Role.FARMACIA)
+    43 │   @ApiOperation({ summary: 'Dispensar medicamento' })
+  > 44 │   async dispenseMedication(@Body() data: Record<string, unknown>, @CurrentUser('id') userId: string) {
+       │                            ^^^^^^^
+    45 │     return this.pharmacyService.dispenseMedication({ ...data, dispensedById: userId } as never);
+    46 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:44:67 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    42 │   @Roles(Role.ADMIN, Role.FARMACIA)
+    43 │   @ApiOperation({ summary: 'Dispensar medicamento' })
+  > 44 │   async dispenseMedication(@Body() data: Record<string, unknown>, @CurrentUser('id') userId: string) {
+       │                                                                   ^^^^^^^^^^^^^^^^^^
+    45 │     return this.pharmacyService.dispenseMedication({ ...data, dispensedById: userId } as never);
+    46 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:50:20 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    48 │   @Get('dispensations/patient/:patientId')
+    49 │   @ApiOperation({ summary: 'Historial de dispensación por paciente' })
+  > 50 │   async getHistory(@Param('patientId', ParseUUIDPipe) patientId: string) {
+       │                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    51 │     return this.pharmacyService.getDispensationHistory(patientId);
+    52 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:3:8 lint/style/useImportType  FIXABLE  ━━━━━━━━━━
+
+  ! All these imports are only used as types.
+  
+    1 │ import { Controller, Get, Post, Body, Param, Query, UseGuards, ParseUUIDPipe } from '@nestjs/common';
+    2 │ import { ApiTags, ApiOperation, ApiBearerAuth } from '@nestjs/swagger';
+  > 3 │ import { PharmacyService } from '../../application/services/pharmacy.service';
+      │        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    4 │ import { JwtAuthGuard, RolesGuard } from '../../../../common/guards';
+    5 │ import { Roles, CurrentUser } from '../../../../common/decorators';
+  
+  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessary modules.
+  
+  i Safe fix: Use import type.
+  
+    3 │ import·type·{·PharmacyService·}·from·'../../application/services/pharmacy.service';
+      │        +++++                                                                       
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts organizeImports ━━━━━━━━━━━━━━━━━━━━━━
+
+  × Import statements could be sorted:
+  
+     1    │ - import·{·Controller,·Get,·Post,·Body,·Param,·Query,·UseGuards,·ParseUUIDPipe·}·from·'@nestjs/common';
+     2    │ - import·{·ApiTags,·ApiOperation,·ApiBearerAuth·}·from·'@nestjs/swagger';
+     3    │ - import·{·PharmacyService·}·from·'../../application/services/pharmacy.service';
+        1 │ + import·{·Role·}·from·'@hospital-insitez/shared-types';
+        2 │ + import·{·Body,·Controller,·Get,·Param,·ParseUUIDPipe,·Post,·Query,·UseGuards·}·from·'@nestjs/common';
+        3 │ + import·{·ApiBearerAuth,·ApiOperation,·ApiTags·}·from·'@nestjs/swagger';
+        4 │ + import·{·CurrentUser,·Roles·}·from·'../../../../common/decorators';
+     4  5 │   import { JwtAuthGuard, RolesGuard } from '../../../../common/guards';
+     5    │ - import·{·Roles,·CurrentUser·}·from·'../../../../common/decorators';
+     6    │ - import·{·Role·}·from·'@hospital-insitez/shared-types';
+        6 │ + import·{·PharmacyService·}·from·'../../application/services/pharmacy.service';
+     7  7 │   
+     8  8 │   @ApiTags('pharmacy')
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:18:26 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    16 │   @Roles(Role.ADMIN, Role.FARMACIA)
+    17 │   @ApiOperation({ summary: 'Registrar medicamento' })
+  > 18 │   async createMedication(@Body() data: Record<string, unknown>) {
+       │                          ^^^^^^^
+    19 │     return this.pharmacyService.createMedication(data as never);
+    20 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:24:17 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    22 │   @Get('medications')
+    23 │   @ApiOperation({ summary: 'Listar medicamentos' })
+  > 24 │   async findAll(@Query('area') area?: string, @Query('lowStock') lowStock?: boolean) {
+       │                 ^^^^^^^^^^^^^^
+    25 │     return this.pharmacyService.findAll({ area, lowStock });
+    26 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:24:47 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    22 │   @Get('medications')
+    23 │   @ApiOperation({ summary: 'Listar medicamentos' })
+  > 24 │   async findAll(@Query('area') area?: string, @Query('lowStock') lowStock?: boolean) {
+       │                                               ^^^^^^^^^^^^^^^^^^
+    25 │     return this.pharmacyService.findAll({ area, lowStock });
+    26 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:44:28 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    42 │   @Roles(Role.ADMIN, Role.FARMACIA)
+    43 │   @ApiOperation({ summary: 'Dispensar medicamento' })
+  > 44 │   async dispenseMedication(@Body() data: Record<string, unknown>, @CurrentUser('id') userId: string) {
+       │                            ^^^^^^^
+    45 │     return this.pharmacyService.dispenseMedication({ ...data, dispensedById: userId } as never);
+    46 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:44:67 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    42 │   @Roles(Role.ADMIN, Role.FARMACIA)
+    43 │   @ApiOperation({ summary: 'Dispensar medicamento' })
+  > 44 │   async dispenseMedication(@Body() data: Record<string, unknown>, @CurrentUser('id') userId: string) {
+       │                                                                   ^^^^^^^^^^^^^^^^^^
+    45 │     return this.pharmacyService.dispenseMedication({ ...data, dispensedById: userId } as never);
+    46 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts:50:20 parse ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Decorators are not valid here.
+  
+    48 │   @Get('dispensations/patient/:patientId')
+    49 │   @ApiOperation({ summary: 'Historial de dispensación por paciente' })
+  > 50 │   async getHistory(@Param('patientId', ParseUUIDPipe) patientId: string) {
+       │                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    51 │     return this.pharmacyService.getDispensationHistory(patientId);
+    52 │   }
+  
+  i Decorators are only valid on class declarations, class expressions, and class methods.
+  
+  i You can enable parameter decorators by setting the `unsafeParameterDecoratorsEnabled` option to `true` in your configuration file.
+  
+
+.\src\modules\pharmacy\interfaces\http\pharmacy.controller.ts format ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Code formatting aborted due to parsing errors. To format code with errors, enable the 'formatter.formatWithErrors' option.
+  
+
+.\src\modules\pharmacy\application\services\pharmacy.service.ts:2:8 lint/style/useImportType  FIXABLE  ━━━━━━━━━━
+
+  ! All these imports are only used as types.
+  
+    1 │ import { Injectable, NotFoundException, BadRequestException } from '@nestjs/common';
+  > 2 │ import { PrismaService } from '../../../prisma/prisma.service';
+      │        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    3 │ import type { MedicationArea } from '@hospital-insitez/shared-types';
+    4 │ 
+  
+  i Importing the types with import type ensures that they are removed by the compilers and avoids loading unnecessary modules.
+  
+  i Safe fix: Use import type.
+  
+    2 │ import·type·{·PrismaService·}·from·'../../../prisma/prisma.service';
+      │        +++++                                                        
+
+.\src\modules\pharmacy\application\services\pharmacy.service.ts organizeImports ━━━━━━━━━━━━━━━━━━━━
+
+  × Import statements could be sorted:
+  
+      1     │ - import·{·Injectable,·NotFoundException,·BadRequestException·}·from·'@nestjs/common';
+      2     │ - import·{·PrismaService·}·from·'../../../prisma/prisma.service';
+      3     │ - import·type·{·MedicationArea·}·from·'@hospital-insitez/shared-types';
+          1 │ + import·type·{·MedicationArea·}·from·'@hospital-insitez/shared-types';
+          2 │ + import·{·BadRequestException,·Injectable,·NotFoundException·}·from·'@nestjs/common';
+          3 │ + import·{·PrismaService·}·from·'../../../prisma/prisma.service';
+      4   4 │   
+      5   5 │   @Injectable()
+  
+
+ ELIFECYCLE  Command failed with exit code 1.
+check ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  × Some errors were emitted while running checks.
+  
+

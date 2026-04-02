@@ -1,0 +1,5 @@
+
+> @hospital-insitez/ui@0.1.0 lint C:\insitez\hospital-insitez\packages\ui
+> biome check .
+
+Checked 3 files in 18ms. No fixes applied.

@@ -1,0 +1,4 @@
+
+> @hospital-insitez/backend@0.1.0 typecheck C:\insitez\hospital-insitez\apps\backend
+> tsc --noEmit
+
